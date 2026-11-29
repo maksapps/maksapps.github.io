@@ -16,3 +16,4 @@ footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-si
 table{border-collapse:collapse;width:100%;font-size:15px}
 td,th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 th{background:var(--soft)}
+.play{display:inline-block;background:linear-gradient(135deg,#5b4af5,#9b5cf6);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:14px 24px;border-radius:16px;box-shadow:0 8px 20px rgba(91,74,245,.3)}

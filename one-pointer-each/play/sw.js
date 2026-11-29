@@ -1,9 +1,7 @@
 /* One Pointer Each - offline support for the web version.
    CACHE is rewritten by scripts/publish-web.sh on every publish so players get updates. */
-var CACHE = 'ope-90dee3c-202611291311';
-var FILES = ['./', 'index.html', 'save.js', 'i18n.js', 'fx.js', 'ads.js', 'reminders.js', 'manifest.webmanifest',
-  'fonts/outfit-latin-500-normal.woff2', 'fonts/outfit-latin-700-normal.woff2', 'fonts/outfit-latin-800-normal.woff2',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
+var CACHE = 'ope-ca47b3c150';
+var FILES = ["./","index.html","app.ca47b3c150.js","manifest.webmanifest","fonts/outfit-latin-500-normal.woff2","fonts/outfit-latin-700-normal.woff2","fonts/outfit-latin-800-normal.woff2","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png"];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));
 });
